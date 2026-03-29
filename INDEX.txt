@@ -1,0 +1,13 @@
+Filip Tanevski
+Index: 243063
+
+Commands used:
+
+git init
+git add README.md
+git commit -m "Initial commit"
+git add SI2026Lab1Main.java
+git commit -m "Add starter code"
+git branch feature-search-books
+git push origin feature-search-books
+git log --oneline --graph --all
