@@ -22,8 +22,13 @@ class Library {
     }
 
     public boolean searchBook(String title) {
-        return false;
+    for (Book book : books) {
+        if (book.title.equalsIgnoreCase(title)) {
+            return true;
+        }
     }
+    return false;
+}
 
     public void borrowBook(String title) {
 
@@ -57,5 +62,6 @@ public class SI2026Lab1Main {
         library.addBook(new Book("Clean Code", "Robert Martin", "Programming"));
 
         System.out.println("Library system initialized.");
+        System.out.println("Search for The Hobbit: " + library.searchBook("The Hobbit"));
     }
 }
